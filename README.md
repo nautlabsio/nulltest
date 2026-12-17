@@ -1,3 +1,12 @@
+<p align="center"><img src="assets/banner.png" alt="nulltest" width="100%"></p>
+
+<p align="center">
+<a href="https://nautlabs.io"><img alt="nautlabs.io" src="https://img.shields.io/badge/nautlabs.io-E2B24C?style=flat-square"></a>
+<a href="https://x.com/NautLabsiO"><img alt="@NautLabsiO" src="https://img.shields.io/badge/@NautLabsiO-000000?style=flat-square&logo=x"></a>
+<img alt="python" src="https://img.shields.io/badge/python-3.8%2B%20·%20stdlib%20only-13213F?style=flat-square">
+<img alt="licence" src="https://img.shields.io/badge/licence-MIT-13213F?style=flat-square">
+</p>
+
 # nulltest
 
 **Does this backtest result beat luck?** One Python file, standard library only, no network.
@@ -58,4 +67,4 @@ This is a statistics tool. Nothing here is investment advice or a recommendation
 
 **CFTC Rule 4.41.** Hypothetical or simulated performance results have certain inherent limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown.
 
-MIT licence · Naut Labs LLC · [nautlabs.io](https://nautlabs.io) · [@NautLabsiO](https://x.com/NautLabsiO)
+MIT licence · Naut Labs LLC · [nautlabs.io](https://nautlabs.io) · [@NautLabsiO](https://x.com/NautLabsiO) · [OKO terminal](https://okoterminal.com)
